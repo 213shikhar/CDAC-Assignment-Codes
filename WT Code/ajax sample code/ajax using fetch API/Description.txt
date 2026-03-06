@@ -1,0 +1,103 @@
+1. What is the Fetch API?
+
+The Fetch API is a modern JavaScript interface for making HTTP requests (like GET, POST, etc.) from the browser.
+
+It is used to:
+
+a.Fetch data from local or remote servers (like a .json file or API).
+
+b.Replace older XMLHttpRequest (AJAX) code with simpler and cleaner syntax.
+
+c.It returns a Promise, which resolves once the data is available or errors out.
+
+
+2. How the program works together:
+
+In index.html, You click the button:
+
+<button onclick="loadData()">Load User</button>
+
+a.The loadData() function is triggered in script.js
+
+b.fetch('user.json') requests the JSON file from the local folder via HTTP.
+
+c.The browser receives the JSON and parses it into a JavaScript object.
+
+d.That object is used to update the HTML page.
+
+
+3. Syntax Overview of fetch api file
+
+fetch('file_or_url')
+  .then(response => response.json())
+  .then(data => {
+    // use the data here
+  })
+  .catch(error => {
+    // handle error
+  });
+
+
+4. Explanation of Program(script.js) Using Fetch API
+script.js (Explained line-by-line)
+
+function loadData() {
+  // 1. Start fetching user.json from same folder
+  fetch('user.json')
+  
+    // 2. When the response is received, parse it as JSON
+    .then(response => {
+      if (!response.ok) {
+        // If file not found or status not 200, throw error
+        throw new Error("Network response was not ok");
+      }
+      return response.json();  // parse JSON from response
+    })
+    
+    // 3. Use the data (JavaScript object now)
+    .then(data => {
+      document.getElementById('output').innerText =
+        `Name: ${data.name}, Age: ${data.age}, City: ${data.city}`;
+    })
+    
+    // 4. Handle any errors (file not found, network issues)
+    .catch(error => {
+      document.getElementById('output').innerText = "Error loading data";
+      console.error('Error:', error);
+    });
+}
+
+
+5.Benefits of Using Fetch API
+
+a.Cleaner and modern syntax
+
+b.Easier to read and chain multiple actions
+
+c.Native in all modern browsers (no need for libraries)
+
+
+
+6. How to run the program:
+
+a. Put all the files in one folder(index,html,script.js,user.json) and open the folder in vscode.
+
+b. Install Live Server Extension
+Click on the Extensions icon on the left sidebar (or press Ctrl+Shift+X)in vs code:
+
+c.In the search box, type:
+Live Server
+Find the one by Ritwick Dey
+
+Click Install
+
+d. Run with Live Server
+In the Explorer panel, right-click on your index.html file.
+
+Click "Open with Live Server"
+
+Your default browser will open the page automatically at a URL like:
+
+http://127.0.0.1:5500/index.html
+
+

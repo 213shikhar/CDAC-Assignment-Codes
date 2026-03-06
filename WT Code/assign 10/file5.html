@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animantion</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("div").mouseenter(function(){
+                $("div").animate({
+                    left: '250px',
+                    opacity: '0.5',
+                    height: '150px',
+                    width: '150px',
+                });
+                $("div").mouseenter(function(){
+                   $("div").animate({
+                    left: '500px',
+                    opacity: '0.8',
+                    height: '200',
+                    width: '150px',
+                });
+                $("div").mouseenter(function(){
+                   $("div").animate({
+                    left: '900px',
+                    opacity: '0.4',
+                    height: '500',
+                    width: '200px',
+                }); 
+                });
+            });
+        });
+        });
+    </script>
+</head>
+<body>
+    <h1>putting animation is div</h1>
+    <div style="background-color: red; height: 100px; width: 100px; position: absolute; color: white;">
+        this is a div.
+    </div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hide Para with #raman</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".raman").hide();
+            $("input").focus(function(){
+                $(this).css("background-color", "red");
+            });
+
+            $("input").blur(function(){
+                $(this).css("background-color", "#ffffff");
+            });
+        });
+    </script>
+
+</head>
+<body>
+    <h1>para with .raman</h1>
+    <p class = "raman">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat velit soluta cum incidunt, corrupti voluptas. Voluptas, corporis perspiciatis consequatur ut, saepe voluptatibus ullam illo doloremque voluptates nam dolorem tempore sequi?
+        At eveniet, sequi quis eos, nemo quas quidem corporis enim maiores eligendi officia hic. Quis iste neque recusandae animi, eligendi quos alias velit? Perferendis et, assumenda tenetur dolores fugiat quidem!
+        Incidunt quis nobis facilis ipsa corporis explicabo recusandae ratione mollitia cumque! Inventore obcaecati sequi quibusdam alias ea a vitae velit ex odit culpa minima quod, itaque eos nulla nesciunt molestiae!
+    </p>
+    
+    <h1>para without .raman</h1>
+    <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat velit soluta cum incidunt, corrupti voluptas. Voluptas, corporis perspiciatis consequatur ut, saepe voluptatibus ullam illo doloremque voluptates nam dolorem tempore sequi?
+        At eveniet, sequi quis eos, nemo quas quidem corporis enim maiores eligendi officia hic. Quis iste neque recusandae animi, eligendi quos alias velit? Perferendis et, assumenda tenetur dolores fugiat quidem!
+        Incidunt quis nobis facilis ipsa corporis explicabo recusandae ratione mollitia cumque! Inventore obcaecati sequi quibusdam alias ea a vitae velit ex odit culpa minima quod, itaque eos nulla nesciunt molestiae!
+    </p>
+
+    <h1>para with .raman</h1>
+    <p class = "raman">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat velit soluta cum incidunt, corrupti voluptas. Voluptas, corporis perspiciatis consequatur ut, saepe voluptatibus ullam illo doloremque voluptates nam dolorem tempore sequi?
+        At eveniet, sequi quis eos, nemo quas quidem corporis enim maiores eligendi officia hic. Quis iste neque recusandae animi, eligendi quos alias velit? Perferendis et, assumenda tenetur dolores fugiat quidem!
+        Incidunt quis nobis facilis ipsa corporis explicabo recusandae ratione mollitia cumque! Inventore obcaecati sequi quibusdam alias ea a vitae velit ex odit culpa minima quod, itaque eos nulla nesciunt molestiae!
+    </p>
+<hr>
+<br>
+<h1>focus textbox color change</h1>
+    <form action="#">
+        input 1: <input type="text">
+        input 2: <input type="text">
+    </form>
+</body>
+</html>

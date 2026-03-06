@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alert enterExit</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".div1").mouseenter(function(){
+                alert("You have entered an element.");
+            });
+
+            $(".div1").mouseleave(function(){
+                alert("You have left the element.");
+            });
+        })
+    </script>
+</head>
+<body>
+<h1>alert when entering and exiting the element</h1>
+    <div class="div1" style="background-color: rgb(165, 228, 149);">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus iure officia qui quas exercitationem fugit vitae alias, voluptas fuga eligendi debitis saepe magni deleniti eius accusamus corrupti libero veniam dolorum!
+    Corporis voluptatibus repudiandae totam, ipsum rerum ab quaerat reprehenderit dignissimos nostrum ad voluptas qui sint aliquam placeat veritatis, blanditiis, sunt temporibus explicabo fugit accusantium. Rem aliquam optio beatae suscipit eius!
+    Libero, voluptates sint. Esse itaque omnis exercitationem at cum assumenda, voluptates sequi ullam eaque neque numquam deserunt consequuntur quod adipisci, quis quasi nisi magnam minima excepturi debitis dolores reiciendis laborum.</div>
+</body>
+</html>

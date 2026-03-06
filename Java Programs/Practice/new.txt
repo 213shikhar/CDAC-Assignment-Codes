@@ -1,0 +1,21 @@
+Main topics in java 
+
+Java basic 
+java loops 
+arrays 
+constructor 
+inheritance 
+abstract 
+interface 
+packages modifiers 
+Java io file handling 
+Exception handling 
+Lambda expression  
+Inner class local class 
+anonymous classes 
+collection
+reflection 
+Generics
+Lambda  
+
+Prepare all these topics for core java final internal exam

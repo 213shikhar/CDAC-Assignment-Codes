@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>all checkboxes</title>
+</head>
+<body>
+    <script>
+        function storeCheckedValues() {
+            let checkedValues = [];
+            // Select all checked checkboxes in the form
+            const checkboxes = document.querySelectorAll('#myForm input[type="checkbox"]:checked');
+            checkboxes.forEach((checkbox) => {
+            checkedValues.push(checkbox.value);
+            });
+            alert("Checked values: " + checkedValues.join(", "));
+        }
+    </script>
+
+    <form id="myForm">
+        <input type="checkbox" name="option" value="Option 1"> Option 1<br>
+        <input type="checkbox" name="option" value="Option 2"> Option 2<br>
+        <input type="checkbox" name="option" value="Option 3"> Option 3<br>
+        <button type="button" onclick="storeCheckedValues()">Get Checked Values</button>
+    </form>
+</body>
+</html>

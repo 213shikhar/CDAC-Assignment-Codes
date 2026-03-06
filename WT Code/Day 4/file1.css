@@ -1,0 +1,45 @@
+h1{
+    font-size : size;
+    font-family : font name for heading ;
+    color : color for heading text;
+    text-align : center;
+}
+
+p{
+    text-indent : paragraph starting margin;
+    color : blue;
+}
+
+.head-div{
+    width: 50%;
+    text-align: center;
+}
+
+.firstPara{
+    width: 50%;
+    text-align: justify;
+}
+
+.frm-div{
+    width: fit-content;
+    padding: 10px;
+    background-color: rgb(181, 238, 238);
+}
+
+.tbl1{
+    color : white;
+    background-color : rgb(29, 102, 175);
+}
+.sub-btn{
+    color: white;
+    background-color: red;
+    width: 100%;
+}
+
+.tbl2 th{
+    background-color: yellow;
+}
+
+.tbl2{
+    background-color: pink;
+}

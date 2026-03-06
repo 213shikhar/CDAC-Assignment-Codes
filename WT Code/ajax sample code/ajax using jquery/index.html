@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery AJAX Example</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <h2>User Details</h2>
+  <button id="loadBtn">Load User</button>
+  <p id="output"></p>
+
+  <script>
+ $(document).ready(function() {
+  $('#loadBtn').click(function() {
+    $.getJSON('user.json', function(data) {
+      $('#output').text(`Name: ${data.name}, Age: ${data.age}, City: ${data.city}`);
+    }).fail(function() {
+      $('#output').text('Error loading data');
+    });
+  });
+});
+
+</script>
+</body>
+</html>

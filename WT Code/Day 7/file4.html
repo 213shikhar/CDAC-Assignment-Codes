@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>factorial</title>
+    <script>
+        function fact(){
+            let n = document.getElementById("nIn").value;
+            n = parseInt(n);
+
+            let f = 1;
+            for(let i = 1; i<=n; i++){
+                f *= i;
+            }
+
+            document.getElementById("fIn").value = f;
+        }
+    </script>
+</head>
+<body>
+    Enter a number: <input type="text" id="nIn"><br><br>
+    Factorial: <input type="text" name="" id="fIn" readonly><br><br>
+    <button onclick="fact()">Calculate</button>
+</body>
+</html>

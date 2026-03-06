@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>string</title>
+    <script>
+        function strLen(){
+            let str = document.getElementById("strId").value;
+            alert("String Length: "+ str.length);
+        }
+        
+        function strLow(){
+            let str = document.getElementById("strId").value;
+            alert("Lowercased: "+str.toLowerCase());
+        }
+        
+        function str4(){
+            let str = document.getElementById("strId").value;
+            alert("First 4 characters: " + str.slice(0,4));
+        }
+    </script>
+</head>
+<body>
+    Enter String: <input type="text" id="strId">
+    <button onclick="strLen()">Length</button>
+    <button onclick="strLow()">Lowercase</button>
+    <button onclick="str4()">First 4 Char</button>
+</body>
+</html>

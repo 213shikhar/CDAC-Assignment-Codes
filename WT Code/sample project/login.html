@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - MovieTicket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="brand">
+                <a href="index.html">MovieTicket</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="career.html">Careers</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="registration.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="form-container">
+            <h2>Login to Your Account</h2>
+            <form id="loginForm" action="#" method="post" novalidate>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message" id="emailError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+                <p class="form-link">Forgot your password? <a href="password.html">Change it here</a>.</p>
+            </form>
+        </div>
+    </main>
+    <script>
+        const form = document.getElementById('loginForm');
+        const email = document.getElementById('email');
+        const password = document.getElementById('password');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Stop form submission
+            validateForm();
+        });
+        function validateForm() {
+            let isValid = true;
+            clearErrors();
+            // Email validation
+            if (email.value.trim() === '') {
+                showError('emailError', 'Email is required.');
+                isValid = false;
+            }
+            // Password validation
+            if (password.value.trim() === '') {
+                showError('passwordError', 'Password is required.');
+                isValid = false;
+            }
+            if (isValid) {
+                // In a real application, you would submit the form here
+                alert('Login successful!');
+                form.reset();
+            }
+        }
+        function showError(elementId, message) {
+            document.getElementById(elementId).textContent = message;
+        }
+        function clearErrors() {
+            document.querySelectorAll('.error-message').forEach(msg => msg.textContent = '');
+        }
+    </script>
+</body>
+</html>

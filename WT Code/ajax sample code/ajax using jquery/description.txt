@@ -1,0 +1,55 @@
+1. workflow of program:
+
+1. when you open index.html in browser, when the document is fully loaded or ready, script.js runs,you click on load button. When a button is clicked, jQuery AJAX ($.getJSON) loads the JSON file(user.json).
+
+2. You have a user.json file that contains some data.
+
+3. then we fetch the data from json file (name,age and city) and the data is displayed on the browser page.
+
+
+
+// 1. Wait until the HTML page has fully loaded
+$(document).ready(function() {
+
+  // 2. Attach a click event to the button with ID "loadBtn"
+  $('#loadBtn').click(function() {
+
+    // 3. Use jQuery’s getJSON() method to fetch data from user.json
+    $.getJSON('user.json', function(data) {
+      // 4. If the file is successfully loaded, update the paragraph with data
+      $('#output').text(`Name: ${data.name}, Age: ${data.age}, City: ${data.city}`);
+    })
+
+    // 5. If the file fails to load (e.g., not found), show error message
+    .fail(function() {
+      $('#output').text('Error loading data');
+    });
+
+  });
+
+});
+
+
+
+
+2. How to run the program:
+
+a. Put all the files in one folder(index,html,script.js,user.json) and open the folder in vscode.
+
+b. Install Live Server Extension
+Click on the Extensions icon on the left sidebar (or press Ctrl+Shift+X)in vs code:
+
+c.In the search box, type:
+Live Server
+Find the one by Ritwick Dey
+
+Click Install
+
+d. Run with Live Server
+In the Explorer panel, right-click on your index.html file.
+
+Click "Open with Live Server"
+
+Your default browser will open the page automatically at a URL like:
+
+http://127.0.0.1:5500/index.html

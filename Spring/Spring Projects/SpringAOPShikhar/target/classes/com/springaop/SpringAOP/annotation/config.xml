@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:p="http://www.springframework.org/schema/p"
+xmlns:aop="http://www.springframework.org/schema/aop"  
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans 
+        http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/aop 
+        http://www.springframework.org/schema/aop/spring-aop.xsd">
+
+<bean id="a1" class="com.springaop.SpringAOP.Account" p:balance="5000"
+p:acctno="2004" p:name="sita"/>
+
+
+<bean id="aspect" class="com.springaop.SpringAOP.aspect.BankAspect" />
+
+<aop:config>
+<aop:aspect  ref="aspect">
+
+<aop:pointcut expression="execution(* com.springaop.SpringAOP.Account.*(..))" id="p1"/>
+<aop:before method="before" pointcut-ref="p1"/>
+
+<aop:after method="done" pointcut-ref="p1"/>
+</aop:aspect>
+</aop:config>
+
+</beans>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:p="http://www.springframework.org/schema/p"
+xmlns:util="http://www.springframework.org/schema/util"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation=
+        "http://www.springframework.org/schema/beans 
+        http://www.springframework.org/schema/beans/spring-beans.xsd 
+        http://www.springframework.org/schema/util 
+        http://www.springframework.org/schema/util/spring-util.xsd">
+        
+        <bean id="faculty2" class="com.cdac.SpringCore.AutoWiring.Faculty" p:fName="Shikhar" p:expertise="spring" autowire-candidate="false"/>
+        <bean id="faculty" class="com.cdac.SpringCore.AutoWiring.Faculty" p:fName="Devika" p:expertise="mern"/>
+        
+        <bean id="c1" class="com.cdac.SpringCore.AutoWiring.Course" p:cName="PGDAC" p:tech="development" autowire="byName"/>
+        <bean id="c2" class="com.cdac.SpringCore.AutoWiring.Course" p:cName="PGDAI" p:tech="machine learning" autowire="byType"/>
+        
+        <bean id="c3" class="com.cdac.SpringCore.AutoWiring.Course" p:cName="PGDAI" p:tech="machine learning" autowire="constructor"/>
+</beans>

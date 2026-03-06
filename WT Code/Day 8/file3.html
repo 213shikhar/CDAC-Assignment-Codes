@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>args handling</title>
+    <script>
+        function describe(name, age){
+            if(arguments.length === 1){
+                return `Given 1 argument. Name is: ${name} and age is: ${age}<br><br>`;
+            }
+            
+            if(arguments.length === 2){
+                return `Given 2 arguments. Name is: ${name} and age is: ${age}.`;
+            }
+        }
+        document.writeln(describe("Shikhar"));
+        document.writeln(describe("Shikhar", 22));
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

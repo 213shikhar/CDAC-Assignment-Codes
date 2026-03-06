@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:p="http://www.springframework.org/schema/p"
+xmlns:util="http://www.springframework.org/schema/util"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation=
+        "http://www.springframework.org/schema/beans 
+        http://www.springframework.org/schema/beans/spring-beans.xsd 
+        http://www.springframework.org/schema/util 
+        http://www.springframework.org/schema/util/spring-util.xsd">
+
+    <!-- bean definitions here -->
+    <!-- way 1 -->
+    <bean name="b1" class="com.assignment.SpringBook.SetterDI.Book" p:bookId="101" p:bookName="Wings Of Fire" p:authorName="Dr. A.P.J. Abdul Kalam"/>
+    
+    <!-- way 2 -->
+    <bean name="b2" class="com.assignment.SpringBook.SetterDI.Book">
+    	<property name="bookId" value="102" />
+    	<property name="bookName" value="The Alchemist" />
+    	<property name="authorName" value="Paulo Coelho"/>
+    </bean>
+    
+    <!-- way 3 -->
+    <bean name="b3" class="com.assignment.SpringBook.SetterDI.Book">
+    	<property name="bookId">
+    		<value>103</value>
+    	</property>
+    	<property name="bookName">
+    		<value>Power Of Now</value>
+    	</property>
+    	<property name="authorName">
+    		<value>Ekchart Tolle</value>
+    	</property>
+    </bean>
+</beans>

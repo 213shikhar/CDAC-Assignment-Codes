@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multiple events in para</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("p").mousedown(function(){
+                $(this).css("background-color", "lightgray");
+            });
+            $("p").mouseup(function(){
+                $(this).css("background-color", "lightblue");
+            });
+            $("p").mouseenter(function(){
+                $(this).css("background-color", "yellow");
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1>1. mousedown:lightgray</h1>
+    <h1>2. mouseup:lightblue</h1>
+    <h1>3. mouseenter:yellow.</h1>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut doloribus totam, fugiat eaque labore inventore molestiae suscipit esse nobis itaque, fugit, quo nesciunt voluptate! Totam sit dolorum ex explicabo quia?
+        Explicabo hic eligendi molestias nemo enim mollitia commodi natus fugit numquam rerum? Neque dolorum autem nesciunt. Doloremque necessitatibus hic omnis quidem, eius porro dolorum culpa facere! Ipsa quae beatae exercitationem.
+        Ad voluptatem quis eos ea. Rerum cupiditate, nisi alias at placeat, totam magnam esse ullam blanditiis, asperiores minus unde labore cum quasi ratione tenetur atque qui perspiciatis. Laboriosam, modi ipsam.
+        Repellendus excepturi consectetur quia. Minima veritatis magni obcaecati ipsum, porro laboriosam iste assumenda, magnam rerum doloremque minus impedit voluptatibus amet harum ratione optio aliquam! Aspernatur perferendis laboriosam beatae vitae repellendus!
+    </p>
+</body>
+</html>

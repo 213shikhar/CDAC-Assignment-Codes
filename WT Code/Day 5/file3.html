@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>q3 largest of 3</title>
+    <script>
+        // Find the largest of three number
+        let n1;
+        let n2;
+        let n3;
+        let largest;
+        n1 = parseInt(prompt("Enter number 1: "));
+        n2 = parseInt(prompt("Enter number 2: "));
+        n3 = parseInt(prompt("Enter number 3: "));
+        if (n1 >= n2 && n1 >= n3) {
+            largest = n1;
+        }
+        else if (n2 >= n1 && n2 >= n3) {
+            largest = n2;
+        }
+        else {
+            largest = n3;
+        }
+        alert("Largest number is: "+largest);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

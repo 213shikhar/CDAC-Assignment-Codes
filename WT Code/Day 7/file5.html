@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hover on div</title>
+    <style>
+    #d1 {
+      width: 300px;
+      height: 150px;
+      border: 2px solid black;
+      text-align: center;
+      line-height: 150px;
+      font-size: 18px;
+      background-color: lightyellow;
+      cursor: pointer;
+    }
+  </style>
+    <script>
+        function disMessage(){
+            document.getElementById("d1").innerHTML = "Hello this a message in div!";
+        }
+        function noMessage(){
+            document.getElementById("d1").innerHTML = "Hover Here";
+        }
+    </script>
+</head>
+<body>
+    <div id="d1" onmouseover="disMessage()" onmouseout="noMessage()">
+        
+    </div>
+</body>
+</html>

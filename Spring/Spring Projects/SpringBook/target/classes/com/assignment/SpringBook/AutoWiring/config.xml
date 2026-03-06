@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:p="http://www.springframework.org/schema/p"
+xmlns:util="http://www.springframework.org/schema/util"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation=
+        "http://www.springframework.org/schema/beans 
+        http://www.springframework.org/schema/beans/spring-beans.xsd 
+        http://www.springframework.org/schema/util 
+        http://www.springframework.org/schema/util/spring-util.xsd">
+
+    <!-- bean definitions here -->
+ 
+    <!-- bean of store class -->
+    <bean id="bookStore" class="com.assignment.SpringBook.AutoWiring.BookStore" p:sid="01" p:sname="sharma book store"/>
+    <bean id="bookStore1" class="com.assignment.SpringBook.AutoWiring.BookStore" p:sid="02" p:sname="dharma book store"/>
+    
+    <!-- bean of book class -->
+    <bean id="b1" class="com.assignment.SpringBook.AutoWiring.Book" p:bookId="100" p:bookName="Angels and Demons" p:authorName="Dan Brown" autowire="byName"/>
+    <bean id="b2" class="com.assignment.SpringBook.AutoWiring.Book" p:bookId="101" p:bookName="Atomic Habits" p:authorName="James Clear" autowire="byName"/>
+    
+</beans>

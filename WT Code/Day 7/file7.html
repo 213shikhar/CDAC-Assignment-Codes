@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>div by 3 and 5</title>
+    <script>
+        function checkDivis(){
+            let n = document.getElementById("001").value;
+            if(n%3==0 & n%5==0){
+                alert("Divisible by both 3 and 5.")
+            }
+            else{
+                alert("Not divisible by both 3 and 5.")
+            }
+        }
+    </script>
+</head>
+<body>
+    Enter Number: <input type="text" id="001">
+    <button onclick="checkDivis()">Check</button>
+</body>
+</html>

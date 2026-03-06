@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>num add to third box</title>
+    <script>
+        function addNum(){
+            let a = document.getElementById("001").value;
+            a = parseInt(a);
+    
+            let b = document.getElementById("002").value;
+            b = parseInt(b);
+
+            let c = a+b;
+            document.getElementById("003").value = c;
+        }
+    </script>
+</head>
+<body>
+    Enter number 1: <input type="text" id="001"><br><br>
+    Enter number 1: <input type="text" id="002"><br><br>
+    <button onclick="addNum()">Add</button><br><br>
+    Result: <input type="text" id="003" readonly>
+</body>
+</html>
